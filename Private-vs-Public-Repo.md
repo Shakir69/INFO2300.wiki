@@ -1,0 +1,3 @@
+#PRIVATE REPO VS PUBLIC REPO
+
+Private repos are essentially better because it does not make the code or any aspects of it open sourced and open for anyone to take it is private and can be accessed by people who are only required to see it in that type of application only certain people are ment to see it where as in an example of a Signal Private Messenger where collabaration is needed and encouraged upon that is where a public repo would be benefit of the most.
